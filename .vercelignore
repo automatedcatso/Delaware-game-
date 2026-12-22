@@ -1,0 +1,6 @@
+.tools
+.env*
+tests
+production
+*.bat
+*.mp4

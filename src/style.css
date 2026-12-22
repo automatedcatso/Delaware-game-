@@ -1,0 +1,49 @@
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/latin-600.css';
+@import '@fontsource/manrope/latin-400.css';
+@import '@fontsource/manrope/latin-600.css';
+@import '@fontsource/manrope/latin-700.css';
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e4bd80;--ivory:#fff1d6;--dim:#b5c3c5;--ink:#09171d;--line:1px solid #ebc99542;--serif:'Cormorant Garamond',Georgia,serif;font:500 16px Manrope,sans-serif;color:var(--ivory);background:#07151e}
+body{margin:0;overflow:hidden;user-select:none}
+button,input,select{color:inherit;font:inherit}
+button{display:inline-flex;gap:.75em;align-items:center;background:none;border:0;cursor:pointer;padding:.65em;transition:background .2s,color .2s,transform .2s}
+button:disabled{opacity:.52;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:hover:not(:disabled){color:#ffda95;background-color:#ffcd7f0d}
+button svg{width:1.28em;height:1.28em;flex-shrink:0}
+[hidden]{display:none!important}
+#world,#grade,#home,#film,#start{position:absolute;inset:0;width:100%;height:100%}
+#world{touch-action:none}
+#grade{pointer-events:none;background:radial-gradient(ellipse at 53% 46%,transparent 44%,#00061154 85%,#00050eaf)}
+#home{background:linear-gradient(90deg,#03090fe8 0%,#060f18bb 23%,#040e1844 45%,transparent 62%),linear-gradient(0deg,#000813b0,transparent 18%);pointer-events:none}
+#title{width:min(43vw,75vh);position:absolute;top:46%;left:5.2%;transform:translateY(-50%);text-align:center;container-type:inline-size}
+.crest{display:block;width:42%;margin:0 auto 2.3%;color:var(--gold);filter:drop-shadow(0 0 12px #fbad513d)}
+h1{font:500 18.3cqw/.98 var(--serif);margin:0;text-shadow:0 1px 30px #ffc6722e;letter-spacing:.044em}
+.strap{display:flex;align-items:center;gap:1.3em;justify-content:center;font-size:2.38cqw;letter-spacing:.29em;font-weight:600;color:var(--gold);margin:2.64% auto 0;text-transform:uppercase;white-space:nowrap}
+.strap:before,.strap:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#deb9819c);width:9.5%}
+.strap:after{transform:scaleX(-1)}
+nav{margin:10.4% auto 0;width:55%;pointer-events:auto;display:grid;gap:.48cqw}
+nav button{position:relative;font-size:clamp(14px,3.04cqw,23px);padding:.68em 1em .68em 1.47em;gap:1.04em;letter-spacing:.046em;font-weight:500;text-shadow:1px 1px 6px #000}
+nav button:not(.primary):hover{transform:translateX(5px)}
+nav button svg{color:var(--gold)}
+.primary{background:linear-gradient(110deg,#efd3a1,#cfa56a);border:1px solid #f9dda8;box-shadow:0 4px 36px #ffc87820;color:#191715;font-weight:700;position:relative;text-shadow:none;border-radius:2px}
+.primary:before{position:absolute;inset:3px;content:'';border:1px solid #744a275c;pointer-events:none}
+.primary:hover:not(:disabled){color:#000;filter:brightness(1.14)}
+nav .primary{padding-block:.84em;margin-bottom:3.7%}
+.primary svg{color:inherit}
+.primary svg:last-child{margin-left:auto;width:1.7em}
+footer{position:absolute;bottom:4%;left:3.2%;right:3.2%;display:flex;justify-content:space-between;align-items:center;gap:.65em;color:#e2d8c6;font-size:clamp(11px,.95vw,16px);letter-spacing:.045em}
+footer span,.entry{font-size:.82em;text-transform:uppercase;letter-spacing:.22em;color:#debb88;font-weight:600;margin-right:1.1em}
+footer i{font-style:normal;font-size:.85em;color:var(--gold);margin:0 .64em}
+.entry{margin:0}.entry span{color:#e2d8c6;margin:0;font-size:1em}
+#tools{position:absolute;right:2.6%;top:4%;display:flex;gap:10px}
+.round{display:inline-grid;place-items:center;padding:0;width:43px;height:43px;background:#04101785;border:var(--line);border-radius:50%;color:#f5dcb5}
+#start{display:grid;place-items:center;background:#06111a;letter-spacing:.18em;color:var(--gold);z-index:10}
+@media(max-aspect-ratio: 6/5){
+ #title{width:min(65vw,67vh);left:3%}#home{background:linear-gradient(90deg,#020914eb,#0008184d 80%)}footer{flex-wrap:wrap}
+}
+@media(max-aspect-ratio: 3/4){
+ #title{width:91vw;left:4.5%;top:52%}#home{background:linear-gradient(0deg,#000812ee,#00121a3a)}.entry{display:none}nav{width:70%}nav button{font-size:16px}footer{justify-content:center;text-align:center}
+}
+@media(max-height:540px){nav{margin-top:4%}nav button{font-size:12px;padding-block:.41em}.crest{width:30%}#tools{top:3%}.round{width:34px;height:34px}footer{bottom:2%}}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Delavere — The Things We Leave Behind</title>
+<meta name="theme-color" content="#07131a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23dda966' d='M16 0L19 12L31 16L19 20L16 32L13 20L1 16L13 12Z'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="world" aria-label="Delavere game world"></canvas>
+<div id="grade"></div>
+<main id="home">
+  <section id="title">
+    <svg viewBox="0 0 220 72" class="crest" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 39h43l4-3 4 3-4 3-4-3m134 0h43m-43 0-4-3-4 3 4 3 4-3M60 24l2 3 3 1-3 1-2 4-1-4-4-1 4-1zM160 24l2 3 3 1-3 1-2 4-1-4-4-1 4-1z"/>
+      <circle cx="110" cy="29" r="24" opacity=".55"/><circle cx="110" cy="29" r="20" opacity=".55"/>
+      <path fill="currentColor" stroke="none" d="M115 12a15 15 0 1 0 10 21A17 17 0 1 1 115 12"/>
+      <g id="wing" fill="#0a1920"><path d="M110 41C98 27 78 23 65 21c2 17 12 23 22 24-3 4-4 13-2 16 13-1 20-8 25-16z"/>
+      <path d="M108 41Q84 41 65 21M105 42L87 45M103 44L85 61M91 41Q75 36 71 28M80 29l4 6M94 48l-4 8 7-6M110 39q-2-11-9-12"/>
+      <path fill="currentColor" d="M80 30l10 4 5 5-8-3zM97 47l3-2-1 4-3 3z"/></g>
+      <use href="#wing" transform="translate(220 0) scale(-1 1)"/>
+      <path fill="currentColor" d="M110 32l3 9-3 16-3-16zM110 59l1 5-1 5-1-5zM115 19l1 4 3 1-3 1-1 4-1-4-3-1 3-1z"/>
+    </svg>
+    <h1>DELAVERE</h1>
+    <div class="strap">The Things We Leave Behind</div>
+    <nav id="choices"></nav>
+  </section>
+  <footer><div><span>Created by</span> streetninjasn <i>✦</i> molliee0046_41578</div><div class="entry"><i>✦</i> Larpathon <span>Submission</span></div></footer>
+</main>
+<div id="hud" hidden></div><div id="tools"></div>
+<div id="film" hidden></div><div id="conversation" hidden></div>
+<div id="caption" hidden aria-live="polite"></div>
+<div id="toast" hidden role="status"></div>
+<dialog id="panel"></dialog>
+<div id="start">Tuning the radio…</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
